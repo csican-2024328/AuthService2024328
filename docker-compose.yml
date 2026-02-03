@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: authservice2024328_postgres
+    restart: always
+    environment:
+      POSTGRES_DB: KinalSportsIN6VB
+      POSTGRES_USER: root
+      POSTGRES_PASSWORD: admin
+    ports:
+      - "5437:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+ 
+volumes:
+  postgres_data:
